@@ -85,14 +85,6 @@
   ],
   "explainers": [
     {
-      "first_seen": "2026-11-13",
-      "id": "interest-rate-differentials-currency-carry",
-      "last_seen": "2026-11-13",
-      "source_urls": [],
-      "summary": "Currencies move with interest-rate differentials: investors borrow low-yield currencies like the yen to hold higher-yield dollar assets, and a wider gap makes that carry trade more attractive.",
-      "title": "Why a bigger Fed hike pushes the yen down"
-    },
-    {
       "first_seen": "2026-11-14",
       "id": "equity-duration-discount-rates",
       "last_seen": "2026-11-14",
@@ -198,26 +190,6 @@
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-13",
-      "id": "nvidia-huang-resigns-europe-stocks",
-      "last_seen": "2026-11-13",
-      "source_urls": [
-        "https://www.galvnews.com/news_reuters/business/european-shares-retreat-from-record-highs-ai-uncertainty-weighs/article_7f5bd8f9-6cf4-5969-8c9a-66527634c99b.html"
-      ],
-      "summary": "Nvidia CEO Jensen Huang abruptly resigned, a day after unconfirmed reports that the board was weighing his removal. The STOXX 600 fell 0.2% to 662.64 after a record high, with Siltronic and Aixtron down more than 1%.",
-      "title": "Nvidia CEO Jensen Huang resigns; European shares slip from record"
-    },
-    {
-      "first_seen": "2026-11-13",
-      "id": "dollar-19-month-high-yen-160",
-      "last_seen": "2026-11-13",
-      "source_urls": [
-        "https://www.reuters.com/5f374b32b07b/world/africa/dollar-near-19-month-high-fed-hike-bets-yen-tests-160-2026-11-13/"
-      ],
-      "summary": "The dollar index reached a 19-month high and the yen hovered at \u00a5159.875 per dollar, renewing intervention concerns, as markets weigh a possible 50 bp Fed hike in December. The euro fell 0.1% to $1.1049.",
-      "title": "Dollar hits 19-month high as yen tests \u00a5160"
-    },
     {
       "first_seen": "2026-11-14",
       "id": "us-ppi-6-5-percent-hike-pricing",
@@ -418,16 +390,6 @@
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-11-13",
-      "id": "gefion-danish-ai-centre-funding",
-      "last_seen": "2026-11-13",
-      "source_urls": [
-        "https://thelongbuild.eu/briefings/2026/11/12/builders-science-briefing"
-      ],
-      "summary": "The Danish Centre for AI Innovation, which operates the Gefion supercomputer, is receiving \u20ac67M. Netcompany joins as a shareholder with \u20ac43.6M and state investor EIFO contributes \u20ac20.1M.",
-      "title": "Denmark's Gefion AI centre gets \u20ac67M, with Netcompany as new shareholder"
-    },
     {
       "first_seen": "2026-11-17",
       "id": "course-corrected-second-fund",
