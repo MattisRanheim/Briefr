@@ -203,6 +203,14 @@
       "source_urls": [],
       "summary": "pass@k rewards a model for succeeding at least once in k tries, while pass^k requires success on all k tries, so per-item success probability p turns into p^k and exposes unreliable models.",
       "title": "pass@k vs. pass^k: best-of-k versus right-every-time"
+    },
+    {
+      "first_seen": "2026-11-30",
+      "id": "fed-funds-futures-implied-probability",
+      "last_seen": "2026-11-30",
+      "source_urls": [],
+      "summary": "A fed funds future settles at 100 minus the month's average policy rate, so its price implies an expected rate, and the gap to the current rate divided by 25 bp gives the implied hike probability.",
+      "title": "How fed funds futures turn into a hike probability"
     }
   ],
   "quant_finance": [
@@ -382,6 +390,16 @@
       ],
       "summary": "Investors pulled a net $22.73B from global equity funds in the week through November 25, per LSEG Lipper. Bond funds had a third straight weekly outflow of $3.51B and gold and precious-metals funds lost $2.14B.",
       "title": "Global equity funds see largest weekly outflow in 14 months"
+    },
+    {
+      "first_seen": "2026-11-30",
+      "id": "us-stocks-rebound-hike-odds-99",
+      "last_seen": "2026-11-30",
+      "source_urls": [
+        "https://www.fxcm.com/eu/insights/global-macro-and-markets-briefing-30-november-2026/"
+      ],
+      "summary": "The S&P 500 rose 1.6% to 7,297.49 in a holiday-shortened session, capping a 5.6% weekly gain, while the 10-year yield sat near 4.94\u20134.98% and markets priced a 99% chance of a 25 bp Fed hike on December 9.",
+      "title": "S&P 500 closes up 1.6% after best week since April 2025; December hike 99% priced"
     }
   ],
   "scandinavian_tech": [
@@ -472,6 +490,16 @@
       ],
       "summary": "Danish pension company PFA committed up to DKK 450M to Copenhagen-based Heartcore Capital's new Fund VI, which targets early-stage tech in AI, quantum technology and robotics.",
       "title": "PFA commits up to DKK 450M to Heartcore Capital's Fund VI"
+    },
+    {
+      "first_seen": "2026-11-30",
+      "id": "eifo-bii-dkk-255m-startups",
+      "last_seen": "2026-11-30",
+      "source_urls": [
+        "https://www.bloomberg.com/news/articles/2026-11-30/denmark-steps-up-life-science-funding-to-keep-pace-with-china"
+      ],
+      "summary": "EIFO will invest DKK 255M (about $37M) over three years in more than 50 startups from the Novo Nordisk Foundation-backed BioInnovation Institute, spanning life science, biosolutions, green tech, health tech, AI and quantum.",
+      "title": "Denmark's EIFO commits DKK 255M to 50+ BioInnovation Institute startups"
     }
   ],
   "swedish_tech": []
