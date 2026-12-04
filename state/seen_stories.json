@@ -47,6 +47,16 @@
       ],
       "summary": "Amazon released Ergo, a mixture-of-experts model with 1.1T total and about 55B active parameters per token, with downloadable weights licensed for commercial use. On Bedrock it is priced at about $1/$3 per million input/output tokens with a 1M-token context window.",
       "title": "Amazon releases open-weight Ergo, a 1.1T-parameter MoE model"
+    },
+    {
+      "first_seen": "2026-12-04",
+      "id": "openai-misses-q4-revenue-targets",
+      "last_seen": "2026-12-04",
+      "source_urls": [
+        "https://www.charlotteobserver.com/news/business/article318391876.html"
+      ],
+      "summary": "The WSJ, via Reuters, reported OpenAI is behind its internal fourth-quarter revenue targets, pushing Nasdaq-100 futures down more than 2%. A separate summary said annualized revenue has stalled near $50B.",
+      "title": "OpenAI reportedly behind internal Q4 revenue targets"
     }
   ],
   "data_science_ml": [
@@ -87,17 +97,19 @@
       ],
       "summary": "Ai2 released MolmoWeb 2 in 4B, intermediate and 27B sizes with weights, data, pipeline, training code and eval harness. The 27B model reached 46.0% perfect completion on the Odysseys benchmark versus a reported 44.5% for Claude Opus 4.6.",
       "title": "Ai2 releases MolmoWeb 2 open visual web agents; 27B model scores 46.0% on Odysseys"
+    },
+    {
+      "first_seen": "2026-12-04",
+      "id": "versamammo-mammography-foundation-model",
+      "last_seen": "2026-12-04",
+      "source_urls": [
+        "https://www.nature.com/articles/s41551-026-01799-0"
+      ],
+      "summary": "A team led by F. Huang, J. Zhu and Y. Yu introduced VersaMammo, evaluated across 92 experiments on five clinical task types. It ranked first in 50 of 68 internal and 20 of 24 external validation experiments.",
+      "title": "VersaMammo mammography foundation model ranks first in 70 of 92 experiments"
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-11-19",
-      "id": "vix-implied-move-arithmetic",
-      "last_seen": "2026-11-19",
-      "source_urls": [],
-      "summary": "The VIX is a strike-weighted average of S&P 500 option prices giving 30-day annualized implied volatility, which can be scaled by the square root of time into expected monthly and daily moves.",
-      "title": "What the VIX level implies about daily moves"
-    },
     {
       "first_seen": "2026-11-20",
       "id": "sparse-lookup-table-models",
@@ -193,30 +205,17 @@
       "source_urls": [],
       "summary": "Japan's Ministry of Finance intervenes by selling dollar reserves to buy yen, which works mainly by signalling and by making speculators fear losses, since it cannot overpower rate differentials alone.",
       "title": "How currency intervention works, and why 160 per dollar matters for yen"
+    },
+    {
+      "first_seen": "2026-12-04",
+      "id": "payrolls-vs-unemployment-divergence",
+      "last_seen": "2026-12-04",
+      "source_urls": [],
+      "summary": "Payrolls come from a survey of employers and the unemployment rate from a survey of households, so the rate can fall when the labour force shrinks.",
+      "title": "Why payrolls can fall while unemployment falls"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-19",
-      "id": "waller-50bp-fed-10y-5-percent",
-      "last_seen": "2026-11-19",
-      "source_urls": [
-        "https://sg.finance.yahoo.com/news/asia-stocks-set-snap-losing-014340794.html"
-      ],
-      "summary": "On Nov 18 the 10-year Treasury yield fell about 3.9 bp to 5.064% while the dollar hit a 19-month high after Waller argued for either a 50 bp December hike or a signal of faster hikes in 2027. Crude fell on a larger-than-expected US inventory build.",
-      "title": "Waller widens the case for hikes as dollar hits 19-month high; 10-year at 5.06%"
-    },
-    {
-      "first_seen": "2026-11-19",
-      "id": "sp500-fifth-loss-nasdaq-futures-rebound",
-      "last_seen": "2026-11-19",
-      "source_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-19-132100065.html",
-        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-11-19/"
-      ],
-      "summary": "On Nov 18 the Dow fell 1.1% to 50,198.17, the S&P 500 fell 0.2% to 7,323.63 and the Nasdaq rose 0.4%, with the VIX at 24.56. On Nov 19 Nasdaq futures indicated a roughly 2% opening gain and European tech rose over 1%.",
-      "title": "S&P 500 loses a fifth straight session; Nasdaq futures point 2% higher before Anthropic IPO"
-    },
     {
       "first_seen": "2026-11-20",
       "id": "global-equities-seventh-losing-session",
@@ -367,19 +366,29 @@
       ],
       "summary": "The dollar index rose 0.2% to 105.02, its highest since March 5, 2025, and dollar-yen traded around 160.67-161, past the 160 level that has raised intervention concerns. US yields rose 2-4 bp across the curve and the Nasdaq fell 0.5%.",
       "title": "Dollar-yen trades above 160 as dollar index reaches 105.02"
+    },
+    {
+      "first_seen": "2026-12-04",
+      "id": "us-november-payrolls-fall-fed-hike",
+      "last_seen": "2026-12-04",
+      "source_urls": [
+        "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/"
+      ],
+      "summary": "Payrolls unexpectedly fell in November while unemployment dropped to 4%. A 25 bp December hike is still priced, but expectations for 2027 hikes fell and the 10-year yield dropped 4 bp to 5.04%.",
+      "title": "US economy loses jobs in November while unemployment falls to 4%"
+    },
+    {
+      "first_seen": "2026-12-04",
+      "id": "bitcoin-falls-to-two-year-low",
+      "last_seen": "2026-12-04",
+      "source_urls": [
+        "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-04/"
+      ],
+      "summary": "Bitcoin fell 3.5% to $51,835 after an overnight drop of roughly 9%, extending a two-year low as the dollar strengthened.",
+      "title": "Bitcoin falls to about $52K, a two-year low"
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-11-19",
-      "id": "cloudbackend-seed-svanberg",
-      "last_seen": "2026-11-19",
-      "source_urls": [
-        "https://www.finsmes.com/2026/11/cloudbackend-raises-e6-6m-in-seed-funding.html"
-      ],
-      "summary": "CloudBackend raised a \u20ac6.6M seed round led by Svanberg's family office, with M2 Asset Management participating. It provides hosting, authentication and payments infrastructure for turning AI-generated prototypes into production apps.",
-      "title": "Link\u00f6ping's CloudBackend raises \u20ac6.6M seed led by Carl-Henric Svanberg's family office"
-    },
     {
       "first_seen": "2026-11-20",
       "id": "seed-capital-fund-v-close",
