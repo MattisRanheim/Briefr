@@ -1,16 +1,6 @@
 {
   "ai_llms": [
     {
-      "first_seen": "2026-11-20",
-      "id": "microsoft-mai-code-2-launch",
-      "last_seen": "2026-11-20",
-      "source_urls": [
-        "https://thenextweb.com/news/microsoft-mai-code-2-licensed-weights-ignite"
-      ],
-      "summary": "Microsoft released MAI Code 2 and MAI Code 2 Flash at Ignite 2026, claiming 98% of GPT-6.1 Sol's coding performance at 40% of the price. Promotional pricing is $0.50/$2.50 per million tokens until May 17, 2027.",
-      "title": "Microsoft launches MAI Code 2 coding models at a fraction of rival prices"
-    },
-    {
       "first_seen": "2026-11-26",
       "id": "openai-matmul-exponent-nine-fourths",
       "last_seen": "2026-11-26",
@@ -57,29 +47,19 @@
       ],
       "summary": "The WSJ, via Reuters, reported OpenAI is behind its internal fourth-quarter revenue targets, pushing Nasdaq-100 futures down more than 2%. A separate summary said annualized revenue has stalled near $50B.",
       "title": "OpenAI reportedly behind internal Q4 revenue targets"
+    },
+    {
+      "first_seen": "2026-12-05",
+      "id": "mi6-chief-ai-crisis-hotlines",
+      "last_seen": "2026-12-05",
+      "source_urls": [
+        "https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
+      ],
+      "summary": "Blaise Metreweli, head of MI6, warned that AI could cause 'broad, complex cyber disruption' and called for crisis hotlines between Western governments and China. She also urged pre-release testing of AI models comparable to aviation and medicine.",
+      "title": "MI6 chief urges AI crisis hotlines with China and pre-release model testing"
     }
   ],
   "data_science_ml": [
-    {
-      "first_seen": "2026-11-20",
-      "id": "postech-llm-designed-lookup-table-model",
-      "last_seen": "2026-11-20",
-      "source_urls": [
-        "https://aiweekly.co/alerts/postech-llms-writing-weights-by-hand-skip-transformers"
-      ],
-      "summary": "POSTECH researchers had Claude Opus 5.5, GPT-6.1 Sol and GPT-6 Astra design models, and all converged on sparse lookup tables. The best reached 54.4% on ARC with 3.35M parameters versus 29.8% for a similarly sized Transformer.",
-      "title": "LLM-designed lookup-table model beats same-size Transformer on ARC"
-    },
-    {
-      "first_seen": "2026-11-20",
-      "id": "visual-cipher-bench-release",
-      "last_seen": "2026-11-20",
-      "source_urls": [
-        "https://arxiv.org/abs/2611.16861"
-      ],
-      "summary": "Einsia AI and Navers Lab tested eight frontier models on 40 visual puzzles over 3,480 attempts. The best, GPT-6 Astra at maximum reasoning, scored 26.7%.",
-      "title": "Visual Cipher Bench: no frontier model exceeds 30% on visual puzzles"
-    },
     {
       "first_seen": "2026-11-29",
       "id": "nvidia-nemotron-parse-synthetic-datasets",
@@ -110,14 +90,6 @@
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-11-20",
-      "id": "sparse-lookup-table-models",
-      "last_seen": "2026-11-20",
-      "source_urls": [],
-      "summary": "A sparse lookup-table model predicts by retrieving a few stored rows keyed on the input, so each prediction is traceable to specific rows and edits are local.",
-      "title": "Lookup-table models: memory as parameters"
-    },
     {
       "first_seen": "2026-11-21",
       "id": "stock-bond-correlation-regimes",
@@ -213,19 +185,17 @@
       "source_urls": [],
       "summary": "Payrolls come from a survey of employers and the unemployment rate from a survey of households, so the rate can fall when the labour force shrinks.",
       "title": "Why payrolls can fall while unemployment falls"
+    },
+    {
+      "first_seen": "2026-12-05",
+      "id": "liquidation-cascades-leveraged-futures",
+      "last_seen": "2026-12-05",
+      "source_urls": [],
+      "summary": "Leveraged long positions are force-closed when margin runs out, and those forced sales push prices down and trigger further liquidations.",
+      "title": "How liquidation cascades work in leveraged futures"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-20",
-      "id": "global-equities-seventh-losing-session",
-      "last_seen": "2026-11-20",
-      "source_urls": [
-        "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-20/"
-      ],
-      "summary": "On Nov 19 the S&P 500 fell 2.02% to 7,175 and the Nasdaq Composite 2.25%, and MSCI ACWI fell for a seventh session, its longest streak since September 2023. Anthropic's debut initially gained over 30% but did not lift AI stocks.",
-      "title": "Wall Street drops about 2% and global equities log a seventh straight loss despite Anthropic debut"
-    },
     {
       "first_seen": "2026-11-21",
       "id": "global-selloff-nasdaq-treasury-rally",
@@ -386,17 +356,27 @@
       ],
       "summary": "Bitcoin fell 3.5% to $51,835 after an overnight drop of roughly 9%, extending a two-year low as the dollar strengthened.",
       "title": "Bitcoin falls to about $52K, a two-year low"
+    },
+    {
+      "first_seen": "2026-12-05",
+      "id": "bitcoin-falls-below-42k-liquidations",
+      "last_seen": "2026-12-05",
+      "source_urls": [],
+      "summary": "Bitcoin dropped below $42,000 on Dec 5 with over \u20a94 trillion of long positions force-liquidated in 24 hours. Aggregate derivatives open interest rose 13.71% to $312.98B while volume fell 12.69% to $1.49T.",
+      "title": "Bitcoin falls below $42,000 as long liquidations top \u20a94 trillion"
+    },
+    {
+      "first_seen": "2026-12-05",
+      "id": "consensus-trap-llm-trading-flash-crash",
+      "last_seen": "2026-12-05",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.05866"
+      ],
+      "summary": "Yiyao Yang's 'The Consensus Trap' finds foundation-model trading compresses spreads and speeds price discovery but increases intraday flash-crash tail risk by 48.30% through algorithmic crowding.",
+      "title": "Paper: LLM-driven trading raises digital-asset flash-crash tail risk by 48.30%"
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-11-20",
-      "id": "seed-capital-fund-v-close",
-      "last_seen": "2026-11-20",
-      "source_urls": [],
-      "summary": "Copenhagen-based Seed Capital closed its fifth fund at \u20ac130M to back 15\u201317 Nordic startups with \u20ac3\u20136M initial cheques. Its focus is fintech, AI-driven B2B, cybersecurity and resilience, and it expands beyond Denmark into Sweden for the first time.",
-      "title": "Seed Capital closes \u20ac130M Fund V and expands into Sweden"
-    },
     {
       "first_seen": "2026-11-24",
       "id": "trustly-60m-funding-round",
