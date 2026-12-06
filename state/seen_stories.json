@@ -91,14 +91,6 @@
   ],
   "explainers": [
     {
-      "first_seen": "2026-11-21",
-      "id": "stock-bond-correlation-regimes",
-      "last_seen": "2026-11-21",
-      "source_urls": [],
-      "summary": "The stock-bond correlation depends on whether growth shocks or inflation shocks dominate: growth shocks push bonds up when stocks fall, inflation shocks push both down.",
-      "title": "Why bonds rally in equity selloffs, except when they don't"
-    },
-    {
       "first_seen": "2026-11-22",
       "id": "dealer-gamma-selloff-amplification",
       "last_seen": "2026-11-22",
@@ -196,27 +188,6 @@
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-21",
-      "id": "global-selloff-nasdaq-treasury-rally",
-      "last_seen": "2026-11-21",
-      "source_urls": [
-        "https://www.reuters.com/5f374b32b07b/world/china/global-markets-global-markets-2026-11-20/",
-        "https://www.reuters.com/business/dollar-near-19-month-peak-ai-jitters-sap-risk-appetite-2026-11-20/"
-      ],
-      "summary": "On Nov 20 the Nasdaq Composite fell 2.37% to 23,314.06 and the S&P 500 fell 1.20%, while the 10-year yield fell about 10 bp to 4.948%. Gold fell 2.02% and bitcoin dropped below $60,000 for the first time since July.",
-      "title": "Nasdaq falls 2.4% as 10-year Treasury yield drops below 5%"
-    },
-    {
-      "first_seen": "2026-11-21",
-      "id": "japan-core-inflation-october-boj",
-      "last_seen": "2026-11-21",
-      "source_urls": [
-        "https://www.reuters.com/business/dollar-near-19-month-peak-ai-jitters-sap-risk-appetite-2026-11-20/"
-      ],
-      "summary": "Japan's October core inflation accelerated to 2.2% year over year, above the Bank of Japan's 2% target for a second straight month. The yen is near 159.50 per dollar, close to the 160 level that has raised intervention concerns.",
-      "title": "Japan's core inflation reaches 2.2%, above BoJ target for a second month"
-    },
     {
       "first_seen": "2026-11-22",
       "id": "nasdaq-sp500-correction-selloff",
