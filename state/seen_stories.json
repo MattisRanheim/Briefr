@@ -87,17 +87,19 @@
       ],
       "summary": "A team led by F. Huang, J. Zhu and Y. Yu introduced VersaMammo, evaluated across 92 experiments on five clinical task types. It ranked first in 50 of 68 internal and 20 of 24 external validation experiments.",
       "title": "VersaMammo mammography foundation model ranks first in 70 of 92 experiments"
+    },
+    {
+      "first_seen": "2026-12-07",
+      "id": "freehand-single-bash-agent-harness",
+      "last_seen": "2026-12-07",
+      "source_urls": [
+        "https://blockvision.news/2026/12/06/freehands-single-shell-design-helped-frontier-ai-models-but-hurt-lower-tier-models-in-tests/"
+      ],
+      "summary": "Microsoft Research Asia-led Freehand gives a model one Bash tool and lets it decide how to work. Across 11 frontier-model comparisons it raised benchmark scores by 5.1% on average and cut cost per task by 49.2% versus official harnesses, but it hurt lower-tier models.",
+      "title": "Freehand: single-Bash-tool agent harness lifts scores 5.1% and cuts cost 49.2%"
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-11-22",
-      "id": "dealer-gamma-selloff-amplification",
-      "last_seen": "2026-11-22",
-      "source_urls": [],
-      "summary": "When dealers are net short options, delta-hedging forces them to sell into falling markets, which amplifies moves as volatility rises.",
-      "title": "Negative gamma: why option dealers can amplify a selloff"
-    },
     {
       "first_seen": "2026-11-23",
       "id": "hedge-fund-gross-vs-net-exposure",
@@ -185,20 +187,17 @@
       "source_urls": [],
       "summary": "Leveraged long positions are force-closed when margin runs out, and those forced sales push prices down and trigger further liquidations.",
       "title": "How liquidation cascades work in leveraged futures"
+    },
+    {
+      "first_seen": "2026-12-07",
+      "id": "crowding-out-bond-supply",
+      "last_seen": "2026-12-07",
+      "source_urls": [],
+      "summary": "Governments and corporations draw on one limited pool of investor money, so a surge of new debt from one borrower raises the yield every other borrower must pay.",
+      "title": "Crowding out: how bond supply competes for the same capital"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-22",
-      "id": "nasdaq-sp500-correction-selloff",
-      "last_seen": "2026-11-22",
-      "source_urls": [
-        "https://yahoo.com/finance/markets/stocks/articles/stocks-enter-correction-territory-driven-210818388.html",
-        "https://finance.yahoo.com/markets/stocks/articles/stock-market-selloff-could-block-151717373.html"
-      ],
-      "summary": "On Nov 20 the Nasdaq Composite fell 5.28% to 22,617.73, the S&P 500 fell 3.70% to 6,910.39 and the Dow fell 1.93% to 48,147.33. The VIX rose 25.49% to 35.69 while the 10-year yield fell to about 4.92% and December Fed hike odds stayed near 92%.",
-      "title": "Nasdaq closes down 5.3% and erases its 2026 gain; S&P 500 and Dow in correction"
-    },
     {
       "first_seen": "2026-11-23",
       "id": "hedge-funds-worst-week-since-april-2025",
@@ -345,6 +344,26 @@
       ],
       "summary": "Yiyao Yang's 'The Consensus Trap' finds foundation-model trading compresses spreads and speeds price discovery but increases intraday flash-crash tail risk by 48.30% through algorithmic crowding.",
       "title": "Paper: LLM-driven trading raises digital-asset flash-crash tail risk by 48.30%"
+    },
+    {
+      "first_seen": "2026-12-07",
+      "id": "chip-stocks-tesla-slide-dec-7",
+      "last_seen": "2026-12-07",
+      "source_urls": [
+        "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+      ],
+      "summary": "At 9:57 a.m. ET on Dec 7 the S&P 500 was down 0.60% and the Nasdaq Composite down 1.17%, while the Philadelphia Semiconductor Index fell 5%. Tesla dropped 11.2% after Tesla and SpaceX ended merger talks, and US exchanges began their first 23-hour session.",
+      "title": "Semiconductor index drops 5% and Tesla falls 11% as AI worries spread"
+    },
+    {
+      "first_seen": "2026-12-07",
+      "id": "bis-ai-selloff-healthy-debt-warning",
+      "last_seen": "2026-12-07",
+      "source_urls": [
+        "https://www.reuters.com/business/retail-consumer/global-markets-bis-pix-2026-12-07/"
+      ],
+      "summary": "The Bank for International Settlements called the multi-trillion-dollar AI-market selloff a 'healthy development'. It warned that rising borrowing by hyperscalers and chipmakers could eventually compete with governments for investor capital.",
+      "title": "BIS calls AI-market selloff healthy but warns on hyperscaler borrowing"
     }
   ],
   "scandinavian_tech": [
@@ -427,6 +446,16 @@
       ],
       "summary": "Qualia raised SEK 60 million, backed by a fund associated with a major US AI company. It grew from 4 to 20 employees in a year and plans a broader launch and faster Swedish hiring.",
       "title": "Stockholm robotics company Qualia raises SEK 60M"
+    },
+    {
+      "first_seen": "2026-12-07",
+      "id": "mavenoid-acquired-by-capacity",
+      "last_seen": "2026-12-07",
+      "source_urls": [
+        "https://www.breakit.se/artikel/48225/svenska-ai-bolaget-mavenoid-saljs-for-300-miljoner"
+      ],
+      "summary": "US serial acquirer Capacity is buying Swedish AI customer-support company Mavenoid for a reported SEK 300 million. Mavenoid's technology joins Capacity's AI-support platform.",
+      "title": "Capacity acquires Swedish AI support company Mavenoid for SEK 300M"
     }
   ],
   "swedish_tech": []
