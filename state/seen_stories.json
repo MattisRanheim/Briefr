@@ -101,14 +101,6 @@
   ],
   "explainers": [
     {
-      "first_seen": "2026-11-23",
-      "id": "hedge-fund-gross-vs-net-exposure",
-      "last_seen": "2026-11-23",
-      "source_urls": [],
-      "summary": "Hedge funds can have low net exposure but high gross exposure, so losses force them to cut positions on both sides, and crowded positions make that selling correlated.",
-      "title": "Gross vs. net exposure: why hedge funds de-risk together"
-    },
-    {
       "first_seen": "2026-11-24",
       "id": "volume-vs-open-interest",
       "last_seen": "2026-11-24",
@@ -195,27 +187,17 @@
       "source_urls": [],
       "summary": "Governments and corporations draw on one limited pool of investor money, so a surge of new debt from one borrower raises the yield every other borrower must pay.",
       "title": "Crowding out: how bond supply competes for the same capital"
+    },
+    {
+      "first_seen": "2026-12-08",
+      "id": "physical-commodity-trader-spreads",
+      "last_seen": "2026-12-08",
+      "source_urls": [],
+      "summary": "Physical traders profit from location and time price spreads, which widen in disruptions and reward whoever controls ships, storage and credit.",
+      "title": "How physical commodity traders earn money from disruption"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-23",
-      "id": "hedge-funds-worst-week-since-april-2025",
-      "last_seen": "2026-11-23",
-      "source_urls": [
-        "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KCN3WY0LL?channel=frL012"
-      ],
-      "summary": "JPMorgan said global hedge funds lost more than 3% in the week ending November 20, the largest weekly drawdown since April 2025. The average November decline reached 4%, accelerating de-risking.",
-      "title": "Hedge funds lose over 3% in worst week since April 2025"
-    },
-    {
-      "first_seen": "2026-11-23",
-      "id": "cleared-cds-margin-record-october",
-      "last_seen": "2026-11-23",
-      "source_urls": [],
-      "summary": "Risk.net data show margin held against centrally cleared CDS reached a record $84 billion in October as credit-market activity increased.",
-      "title": "Margin on cleared credit-default swaps hits record $84B in October"
-    },
     {
       "first_seen": "2026-11-24",
       "id": "nvidia-reinstates-huang-rally",
@@ -364,6 +346,27 @@
       ],
       "summary": "The Bank for International Settlements called the multi-trillion-dollar AI-market selloff a 'healthy development'. It warned that rising borrowing by hyperscalers and chipmakers could eventually compete with governments for investor capital.",
       "title": "BIS calls AI-market selloff healthy but warns on hyperscaler borrowing"
+    },
+    {
+      "first_seen": "2026-12-08",
+      "id": "nvidia-slide-fed-hike-odds",
+      "last_seen": "2026-12-08",
+      "source_urls": [
+        "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
+      ],
+      "summary": "Asian shares extended the AI-valuation selloff. Nvidia rebounded 1.4% premarket after losing more than 16% in four sessions, while a 25 bp Fed hike on December 9 was priced at 93.6% and the 10-year yield was 4.987%.",
+      "title": "Nvidia down over 16% in four sessions as Fed hike odds slip to 93.6%"
+    },
+    {
+      "first_seen": "2026-12-08",
+      "id": "trafigura-record-profit-dividend",
+      "last_seen": "2026-12-08",
+      "source_urls": [
+        "https://www.reuters.com/markets/europe/trafigura-posts-record-83-billion-profit-nearly-triples-dividend-2026-12-08/"
+      ],
+      "summary": "Commodities trader Trafigura reported a record annual profit of $8.3 billion and nearly tripled its dividend, attributing the result to energy-supply disruptions linked to the U.S.\u2013Iran war.",
+      "title": "Trafigura posts record $8.3B profit and nearly triples dividend"
     }
   ],
   "scandinavian_tech": [
