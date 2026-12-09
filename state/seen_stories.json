@@ -97,17 +97,19 @@
       ],
       "summary": "Microsoft Research Asia-led Freehand gives a model one Bash tool and lets it decide how to work. Across 11 frontier-model comparisons it raised benchmark scores by 5.1% on average and cut cost per task by 49.2% versus official harnesses, but it hurt lower-tier models.",
       "title": "Freehand: single-Bash-tool agent harness lifts scores 5.1% and cuts cost 49.2%"
+    },
+    {
+      "first_seen": "2026-12-09",
+      "id": "moss-fastlane-1-voice-model",
+      "last_seen": "2026-12-09",
+      "source_urls": [
+        "https://www.moss.dev/blog/moss-fastlane"
+      ],
+      "summary": "Moss Inference launched fastlane-1 for low-latency voice agents. It scored a 64.5% task-completion pass rate and 242 ms median time to first token, ranking No. 1 of 32 models in Bluejay Labs' CALLM evaluation.",
+      "title": "Moss Inference's fastlane-1 ranks first of 32 models on Bluejay Labs' CALLM voice-agent benchmark"
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-11-24",
-      "id": "volume-vs-open-interest",
-      "last_seen": "2026-11-24",
-      "source_urls": [],
-      "summary": "Volume counts contracts traded in a day, while open interest counts positions still outstanding, so record volume can reflect churn rather than larger net risk.",
-      "title": "Volume vs. open interest in futures"
-    },
     {
       "first_seen": "2026-11-25",
       "id": "cds-spread-default-probability",
@@ -195,29 +197,17 @@
       "source_urls": [],
       "summary": "Physical traders profit from location and time price spreads, which widen in disruptions and reward whoever controls ships, storage and credit.",
       "title": "How physical commodity traders earn money from disruption"
+    },
+    {
+      "first_seen": "2026-12-09",
+      "id": "reserve-management-purchases",
+      "last_seen": "2026-12-09",
+      "source_urls": [],
+      "summary": "Central banks can buy securities to keep bank reserves ample as the system grows, which is a plumbing operation distinct from QE's aim of lowering long-term yields.",
+      "title": "Reserve-management purchases: buying bonds without easing"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-24",
-      "id": "nvidia-reinstates-huang-rally",
-      "last_seen": "2026-11-24",
-      "source_urls": [
-        "https://www.reuters.com/world/asia-pacific/global-markets-view-europe-2026-11-24/"
-      ],
-      "summary": "Nvidia rose 31% on Monday after reinstating Jensen Huang as CEO, lifting the S&P 500 by 4.7% and the Nasdaq 100 by 6.5%. By Tuesday AI shares were retreating and Nasdaq futures were lower.",
-      "title": "Nvidia jumps 31% as Huang is reinstated as CEO; rally fades Tuesday"
-    },
-    {
-      "first_seen": "2026-11-24",
-      "id": "cme-record-daily-volume",
-      "last_seen": "2026-11-24",
-      "source_urls": [
-        "https://www.morningstar.com/news/dow-jones/202611245332/cme-group-hits-new-volume-record-amid-nvidia-interest-rate-volatility"
-      ],
-      "summary": "CME traded nearly 71.5M contracts on Monday, beating the 67.1M record from February 2025. Treasury-futures volume hit a record 41.4M contracts.",
-      "title": "CME sets single-day volume record of 71.5M contracts"
-    },
     {
       "first_seen": "2026-11-25",
       "id": "nasdaq-futures-tariff-selloff-hike-odds",
@@ -367,19 +357,21 @@
       ],
       "summary": "Commodities trader Trafigura reported a record annual profit of $8.3 billion and nearly tripled its dividend, attributing the result to energy-supply disruptions linked to the U.S.\u2013Iran war.",
       "title": "Trafigura posts record $8.3B profit and nearly triples dividend"
+    },
+    {
+      "first_seen": "2026-12-09",
+      "id": "fed-hikes-25bp-signals-2027",
+      "last_seen": "2026-12-09",
+      "source_urls": [
+        "https://reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+        "https://reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
+        "https://reuters.com/business/finance/fed-gets-closer-critical-debate-over-future-balance-sheet-2026-12-09/"
+      ],
+      "summary": "The Fed raised rates by 25 bp and indicated 50 bp more could follow by end-2027. The S&P 500 fell 0.78% to 7,200.75 and the Nasdaq 0.71% to 23,855.39. Officials are also weighing reserve-management purchases on a roughly $6.8T balance sheet.",
+      "title": "Fed hikes 25 bp and signals another 50 bp by end of 2027"
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-11-24",
-      "id": "trustly-60m-funding-round",
-      "last_seen": "2026-11-24",
-      "source_urls": [
-        "https://www.breakit.se/artikel/48117/trustly-stanger-rundan-tar-in-600-miljoner"
-      ],
-      "summary": "Swedish fintech Trustly closed a $60M (about SEK 600M) round with existing owners Nordic Capital and Alfv\u00e9n & Didrikson plus BlackRock funds. CEO Johan Tj\u00e4rnberg says the money supports its AI strategy.",
-      "title": "Trustly closes $60M round with Nordic Capital and BlackRock funds"
-    },
     {
       "first_seen": "2026-11-25",
       "id": "stegra-2-billion-funding-shortfall",
@@ -459,6 +451,16 @@
       ],
       "summary": "US serial acquirer Capacity is buying Swedish AI customer-support company Mavenoid for a reported SEK 300 million. Mavenoid's technology joins Capacity's AI-support platform.",
       "title": "Capacity acquires Swedish AI support company Mavenoid for SEK 300M"
+    },
+    {
+      "first_seen": "2026-12-09",
+      "id": "sierra-stockholm-office",
+      "last_seen": "2026-12-09",
+      "source_urls": [
+        "https://www.breakit.se/artikel/48244/openai-ordforandens-bret-taylors-bolag-sierra-oppnar-kontor-i-stockholm"
+      ],
+      "summary": "Bret Taylor's AI company Sierra will open a Stockholm office in early 2027 and has started recruiting in Sweden. It raised $1.75B at a $30B valuation in late November.",
+      "title": "Sierra to open a Stockholm office in early 2027"
     }
   ],
   "swedish_tech": []
