@@ -1,16 +1,6 @@
 {
   "ai_llms": [
     {
-      "first_seen": "2026-11-26",
-      "id": "openai-matmul-exponent-nine-fourths",
-      "last_seen": "2026-11-26",
-      "source_urls": [
-        "https://www.iqimath.com/2026/11/the-matrix-multiplication-exponent-is-nine-fourths/"
-      ],
-      "summary": "OpenAI published a preprint titled 'The matrix multiplication exponent is nine fourths', claiming \u03c9 = 9/4 over every field via matching upper and lower bounds. It is an unvalidated claim and would not directly speed up practical matrix operations.",
-      "title": "OpenAI preprint claims the matrix-multiplication exponent is exactly 9/4"
-    },
-    {
       "first_seen": "2026-11-29",
       "id": "deepmind-humanitys-first-exam-benchmark",
       "last_seen": "2026-11-29",
@@ -57,6 +47,16 @@
       ],
       "summary": "Blaise Metreweli, head of MI6, warned that AI could cause 'broad, complex cyber disruption' and called for crisis hotlines between Western governments and China. She also urged pre-release testing of AI models comparable to aviation and medicine.",
       "title": "MI6 chief urges AI crisis hotlines with China and pre-release model testing"
+    },
+    {
+      "first_seen": "2026-12-11",
+      "id": "openai-gpt-6-3-astra-launch",
+      "last_seen": "2026-12-11",
+      "source_urls": [
+        "https://reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11"
+      ],
+      "summary": "OpenAI released GPT-6.3 Astra, which can work autonomously on one problem for over 24 hours and which OpenAI says beats Gemini 4 Neon and Claude Fable 5.2 on complex coding at about a tenth of Fable's per-task cost. API pricing is unchanged at $8/$40 per million tokens.",
+      "title": "OpenAI launches GPT-6.3 Astra with 24-hour persistent mode"
     }
   ],
   "data_science_ml": [
@@ -107,17 +107,19 @@
       ],
       "summary": "Moss Inference launched fastlane-1 for low-latency voice agents. It scored a 64.5% task-completion pass rate and 242 ms median time to first token, ranking No. 1 of 32 models in Bluejay Labs' CALLM evaluation.",
       "title": "Moss Inference's fastlane-1 ranks first of 32 models on Bluejay Labs' CALLM voice-agent benchmark"
+    },
+    {
+      "first_seen": "2026-12-11",
+      "id": "grafana-o11y-1-flash-release",
+      "last_seen": "2026-12-11",
+      "source_urls": [
+        "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+      ],
+      "summary": "Grafana Labs released O11y-1 Flash, an open-weight observability model, and Gavel-1, decision models for judging agent task completion. On o11y-bench, O11y-1 Flash solved 52 of 64 tasks across all three attempts versus 41 of 64 for the top Qwen3.8-27B result.",
+      "title": "Grafana releases open-weight O11y-1 Flash and Gavel-1 models"
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-11-26",
-      "id": "matrix-multiplication-exponent-omega",
-      "last_seen": "2026-11-26",
-      "source_urls": [],
-      "summary": "\u03c9 is the exponent in the best possible n^\u03c9 cost of multiplying two n\u00d7n matrices; upper bounds come from algorithms, lower bounds are far harder, and record-setting algorithms are impractical.",
-      "title": "What the matrix-multiplication exponent \u03c9 measures"
-    },
     {
       "first_seen": "2026-11-27",
       "id": "pension-funds-venture-access-frictions",
@@ -205,6 +207,14 @@
       "source_urls": [],
       "summary": "The 2-year yield tracks the expected policy path while the 10-year reflects longer-run growth and inflation, so hikes tend to lift the short end more and narrow the 2s10s spread.",
       "title": "Why rate hikes flatten the yield curve"
+    },
+    {
+      "first_seen": "2026-12-11",
+      "id": "credit-spread-merton-model",
+      "last_seen": "2026-12-11",
+      "source_urls": [],
+      "summary": "In Merton's model a company's equity is a call option on its assets, so the credit spread is the price of the default put embedded in its debt and widens with leverage and asset volatility.",
+      "title": "What a credit spread actually prices (the Merton view)"
     }
   ],
   "quant_finance": [
@@ -369,19 +379,29 @@
       ],
       "summary": "The Fed's hike to 4.00%-4.25% was unanimous, with a further 50 bp signaled for 2027. The 2s10s spread narrowed to about 13 bp, its flattest since December 2024.",
       "title": "Treasury 2s10s curve flattens to about 13 bp after unanimous Fed hike"
+    },
+    {
+      "first_seen": "2026-12-11",
+      "id": "us-junk-bond-spreads-ai-debt",
+      "last_seen": "2026-12-11",
+      "source_urls": [
+        "http://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+      ],
+      "summary": "The average spread on US-dollar junk bonds reached 377 bp over Treasuries in late November, up 117 bp in three months and the highest since April 2025, as heavy AI-infrastructure borrowing raises supply and financing costs for weaker companies.",
+      "title": "US junk bond spreads hit 377 bp on AI borrowing worries"
+    },
+    {
+      "first_seen": "2026-12-11",
+      "id": "asia-selloff-kospi-taiwan-warsh",
+      "last_seen": "2026-12-11",
+      "source_urls": [
+        "http://reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+      ],
+      "summary": "South Korea's KOSPI and Taiwan equities fell nearly 5% and Japan's Nikkei more than 3% after Fed Chair Kevin Warsh said inflation remained 'too high' following the hike. US futures were down about 0.4-0.5% and the dollar strengthened.",
+      "title": "KOSPI and Taiwan stocks fall nearly 5% after Warsh says inflation too high"
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-11-26",
-      "id": "monterro-hoglund-sek-1-7bn-venture",
-      "last_seen": "2026-11-26",
-      "source_urls": [
-        "https://www.breakit.se/artikel/48132/epidemic-grundaren-oscar-hoglund-startar-miljardfond-hos-monterro-ska-bygga-bolag-fran-grunden"
-      ],
-      "summary": "Monterro and Epidemic Sound founder Oscar H\u00f6glund are launching a SEK 1.7 billion venture to build niche software companies from scratch. They are recruiting founders with established industry backgrounds.",
-      "title": "Monterro and Oscar H\u00f6glund launch SEK 1.7B venture to build AI-era software companies"
-    },
     {
       "first_seen": "2026-11-27",
       "id": "denmark-pension-funds-startup-capital",
@@ -461,6 +481,16 @@
       ],
       "summary": "Danish DTU spinout FRAXIS raised \u20ac1 million from PSV Tech, DTU SkyFactory and EIFO. Its technology helps banks detect and stop payments to scammers, and its system checks links users add to wish lists in Denmark, Norway and Sweden.",
       "title": "DTU spinout FRAXIS raises \u20ac1M to help banks stop scam payments"
+    },
+    {
+      "first_seen": "2026-12-11",
+      "id": "encore-seed-plus-dig-ventures",
+      "last_seen": "2026-12-11",
+      "source_urls": [
+        "https://dealroom.co/news/180355-encore-raises-6-38m-to-help-ai-agents-ship-code-safely/"
+      ],
+      "summary": "Stockholm developer-infrastructure startup Encore raised SEK 66M (about $6.38M) in a Seed+ round led by DIG Ventures, announced December 9. It builds tools to help teams deploy and manage AI-agent-generated code more safely.",
+      "title": "Stockholm's Encore raises SEK 66M Seed+ led by DIG Ventures"
     }
   ],
   "swedish_tech": []
