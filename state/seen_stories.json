@@ -121,14 +121,6 @@
   ],
   "explainers": [
     {
-      "first_seen": "2026-11-27",
-      "id": "pension-funds-venture-access-frictions",
-      "last_seen": "2026-11-27",
-      "source_urls": [],
-      "summary": "Large pension funds face ticket-size and fixed-cost frictions in backing venture funds, so they must allocate big sums through a limited number of vehicles.",
-      "title": "Why pension money struggles to reach venture capital"
-    },
-    {
       "first_seen": "2026-11-29",
       "id": "pass-at-k-vs-pass-hat-k",
       "last_seen": "2026-11-29",
@@ -218,26 +210,6 @@
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-11-27",
-      "id": "global-stocks-rebound-yields-rise",
-      "last_seen": "2026-11-27",
-      "source_urls": [
-        "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/"
-      ],
-      "summary": "Nasdaq futures rose 2.4% and S&P 500 futures 1.6%, with the Nikkei up 1.9%, while the 10-year Treasury yield rose 7 bp to 4.92%. Gold gained 1.8%, silver 4.8% and Brent was near $98.",
-      "title": "Global stocks rebound as AI worries ease; Treasury yields and metals rise"
-    },
-    {
-      "first_seen": "2026-11-27",
-      "id": "global-equity-fund-outflow-record",
-      "last_seen": "2026-11-27",
-      "source_urls": [
-        "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-11-27/"
-      ],
-      "summary": "Investors pulled a net $22.73B from global equity funds in the week through November 25, per LSEG Lipper. Bond funds had a third straight weekly outflow of $3.51B and gold and precious-metals funds lost $2.14B.",
-      "title": "Global equity funds see largest weekly outflow in 14 months"
-    },
     {
       "first_seen": "2026-11-30",
       "id": "us-stocks-rebound-hike-odds-99",
@@ -402,26 +374,6 @@
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-11-27",
-      "id": "denmark-pension-funds-startup-capital",
-      "last_seen": "2026-11-27",
-      "source_urls": [
-        "https://www.bloomberg.com/news/articles/2026-11-26/denmark-looks-to-france-to-unlock-pension-billions-for-startups"
-      ],
-      "summary": "Denmark's Ministry for Taxation and Growth is partnering with 13 pension funds to make investing in European venture and growth funds easier and cheaper, partly modeled on France's approach. The aim is to reduce Danish companies' reliance on US capital.",
-      "title": "Denmark enlists 13 pension funds to channel money into European venture funds"
-    },
-    {
-      "first_seen": "2026-11-27",
-      "id": "audun-3m-debt-collection-seed",
-      "last_seen": "2026-11-27",
-      "source_urls": [
-        "https://techfundingnews.com/norwegian-ai-debt-collection-startup-audun-raises-3m-from-y-combinator-and-alliance-vc/"
-      ],
-      "summary": "Audun raised $3M from Y Combinator and Alliance VC. It holds a Norwegian debt-collection licence, serves several dozen clients and plans to expand to Sweden first, then other markets next year.",
-      "title": "Norway's Audun raises $3M from Y Combinator and Alliance VC for AI debt collection"
-    },
     {
       "first_seen": "2026-11-29",
       "id": "pfa-heartcore-fund-vi-commitment",
