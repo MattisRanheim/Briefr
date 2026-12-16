@@ -183,6 +183,14 @@
       "source_urls": [],
       "summary": "A 2-year yield is roughly the average expected policy rate over two years plus a term premium, so its distance from the current policy rate shows how many hikes or cuts are priced.",
       "title": "Reading the 2-year yield: expected policy path plus term premium"
+    },
+    {
+      "first_seen": "2026-12-16",
+      "id": "stock-bond-correlation-regimes",
+      "last_seen": "2026-12-16",
+      "source_urls": [],
+      "summary": "The sign of the stock-bond correlation depends on whether growth fears or inflation and rate fears are driving markets.",
+      "title": "Why stocks and bonds sometimes fall together and sometimes diverge"
     }
   ],
   "quant_finance": [
@@ -347,6 +355,22 @@
       ],
       "summary": "On Dec 14 the S&P 500 fell 1.15% to 6,984.58, the Nasdaq 1.18% to 23,308.75 and the Dow 1.01% to 48,499.55 after Oracle's earnings did not ease AI-spending concerns. The 2-year Treasury yield fell for a fifth straight session to 4.7274%.",
       "title": "Oracle earnings fail to calm AI worries; S&P 500 falls 1.15% to 6,984.58"
+    },
+    {
+      "first_seen": "2026-12-16",
+      "id": "global-selloff-deepens-apac-lowest-april",
+      "last_seen": "2026-12-16",
+      "source_urls": [],
+      "summary": "The S&P 500 fell 1.30% to 6,893.46, the Dow 1.62% and the Nasdaq 0.87%, while the 2-year yield fell to 4.689% and Brent and WTI dropped about 2% to their lowest closes since early August. On Dec 16 MSCI's Asia-Pacific index fell 1.9% to its lowest since April.",
+      "title": "S&P 500 falls 1.30% to 6,893 and Asia-Pacific stocks hit lowest since April"
+    },
+    {
+      "first_seen": "2026-12-16",
+      "id": "dollar-holds-despite-soft-ppi",
+      "last_seen": "2026-12-16",
+      "source_urls": [],
+      "summary": "The dollar stayed near a 21-month high on Dec 16 after softer US producer prices left expectations of a Fed hike next month intact. The Australian dollar hit its weakest since August 2025, bitcoin fell 2.1% to $44,258.64 and ether 1.3% to $1,379.87.",
+      "title": "Dollar holds near 21-month high as softer PPI fails to dent Fed hike bets"
     }
   ],
   "scandinavian_tech": [
