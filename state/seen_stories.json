@@ -1,16 +1,6 @@
 {
   "ai_llms": [
     {
-      "first_seen": "2026-12-02",
-      "id": "amazon-ergo-open-weight-launch",
-      "last_seen": "2026-12-02",
-      "source_urls": [
-        "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855"
-      ],
-      "summary": "Amazon released Ergo, a mixture-of-experts model with 1.1T total and about 55B active parameters per token, with downloadable weights licensed for commercial use. On Bedrock it is priced at about $1/$3 per million input/output tokens with a 1M-token context window.",
-      "title": "Amazon releases open-weight Ergo, a 1.1T-parameter MoE model"
-    },
-    {
       "first_seen": "2026-12-04",
       "id": "openai-misses-q4-revenue-targets",
       "last_seen": "2026-12-04",
@@ -105,14 +95,6 @@
   ],
   "explainers": [
     {
-      "first_seen": "2026-12-02",
-      "id": "moe-total-vs-active-parameters",
-      "last_seen": "2026-12-02",
-      "source_urls": [],
-      "summary": "In an MoE model, per-token compute and memory traffic scale with active parameters, while memory capacity needed to host the model scales with total parameters.",
-      "title": "Mixture-of-experts: why total and active parameters set different costs"
-    },
-    {
       "first_seen": "2026-12-03",
       "id": "fx-intervention-yen",
       "last_seen": "2026-12-03",
@@ -199,20 +181,17 @@
       "source_urls": [],
       "summary": "A weaker currency raises import prices and can feed into domestic inflation, so rate gaps versus other central banks matter more for small open economies.",
       "title": "Exchange-rate pass-through: why a small open economy's central bank watches its currency"
+    },
+    {
+      "first_seen": "2026-12-17",
+      "id": "crowded-trades-short-covering",
+      "last_seen": "2026-12-17",
+      "source_urls": [],
+      "summary": "When many leveraged funds hold the same one-way bet, a small adverse move forces them to close at the same time, and that buying or selling pushes the price further against them.",
+      "title": "Why crowded trades reverse violently"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-02",
-      "id": "treasury-yields-back-above-five-percent",
-      "last_seen": "2026-12-02",
-      "source_urls": [
-        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
-        "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
-      ],
-      "summary": "Strong job-openings and manufacturing data pushed the 2-year yield up about 10 bp and the 10-year up about 13 bp, back above 5%. The dollar gained roughly 0.4% for a fourth straight session and the yen weakened toward levels that raise intervention risk.",
-      "title": "US 10-year yield climbs back above 5% on hawkish Fed bets as dollar nears 21-month high"
-    },
     {
       "first_seen": "2026-12-03",
       "id": "dollar-yen-breaks-160",
@@ -389,6 +368,26 @@
       ],
       "summary": "Sweden's central bank kept its policy rate at 2.00% and said another increase had become less likely because underlying inflationary pressure was lower than expected. This contrasts with expected hikes from the ECB, Bank of England and Bank of Japan this week.",
       "title": "Riksbank holds at 2.00% and sees lower odds of an early-2027 hike"
+    },
+    {
+      "first_seen": "2026-12-17",
+      "id": "hedge-funds-yen-shorts-surge",
+      "last_seen": "2026-12-17",
+      "source_urls": [
+        "https://bloomberg.com/news/articles/2026-12-17/hedge-funds-boost-yen-shorts-as-intervention-risks-mount"
+      ],
+      "summary": "Leveraged funds' net short yen positions rose to 28,621 contracts for the week through Dec 14, more than four times the prior week, as the yen weakened past 162 per dollar toward levels that triggered record intervention earlier in 2026.",
+      "title": "Hedge funds quadruple net yen shorts as yen weakens past 162"
+    },
+    {
+      "first_seen": "2026-12-17",
+      "id": "bund-yields-ecb-hike-pricing",
+      "last_seen": "2026-12-17",
+      "source_urls": [
+        "https://www.reuters.com/markets/europe/markets-price-two-ecb-hikes-by-march-easing-after-summer-2026-12-17"
+      ],
+      "summary": "On Dec 17 Germany's 10-year yield rose 3.5 bp to 3.13% and the 2-year rose 3 bp to 3.00% as traders priced an ECB hike that day and another by March 2027.",
+      "title": "Bund yields rise as markets price an ECB hike today and another by March"
     }
   ],
   "scandinavian_tech": [
