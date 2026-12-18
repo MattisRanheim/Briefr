@@ -39,19 +39,19 @@
       ],
       "summary": "DeepSeek released V4.1 Flash 1214 on Dec 14. Reported scores versus Flash 1017: Terminal-Bench 4.1 39.2% to 61.1%, Terminal-Bench Science 0.1 11.3% to 46.5%, SWE-sweep 4.9% to 13.1%, OSWorld V2.1 offline subset 74.9% to 83.3%, THU-ResearchMath 42.7% to 65.7%.",
       "title": "DeepSeek releases V4.1 Flash 1214 with large agentic benchmark gains"
+    },
+    {
+      "first_seen": "2026-12-18",
+      "id": "mistral-5-nano-flash-release",
+      "last_seen": "2026-12-18",
+      "source_urls": [
+        "https://dealroom.co/news/183009-mistral-s-open-weight-models-undercut-china-on-price-at-0-21-per-million/"
+      ],
+      "summary": "Mistral released preview versions of the open-weight Mistral 5 Nano and Flash on Dec 17, co-pretrained with NVIDIA and downloadable on Hugging Face. Flash API pricing is $0.21/$0.60 per million input/output tokens, with Nano at half that.",
+      "title": "Mistral releases open-weight Mistral 5 Nano and Flash previews"
     }
   ],
   "data_science_ml": [
-    {
-      "first_seen": "2026-12-03",
-      "id": "ai2-molmoweb-2-release",
-      "last_seen": "2026-12-03",
-      "source_urls": [
-        "https://allenai.org/blog/molmoweb2"
-      ],
-      "summary": "Ai2 released MolmoWeb 2 in 4B, intermediate and 27B sizes with weights, data, pipeline, training code and eval harness. The 27B model reached 46.0% perfect completion on the Odysseys benchmark versus a reported 44.5% for Claude Opus 4.6.",
-      "title": "Ai2 releases MolmoWeb 2 open visual web agents; 27B model scores 46.0% on Odysseys"
-    },
     {
       "first_seen": "2026-12-04",
       "id": "versamammo-mammography-foundation-model",
@@ -94,14 +94,6 @@
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-12-03",
-      "id": "fx-intervention-yen",
-      "last_seen": "2026-12-03",
-      "source_urls": [],
-      "summary": "Japan's Ministry of Finance intervenes by selling dollar reserves to buy yen, which works mainly by signalling and by making speculators fear losses, since it cannot overpower rate differentials alone.",
-      "title": "How currency intervention works, and why 160 per dollar matters for yen"
-    },
     {
       "first_seen": "2026-12-04",
       "id": "payrolls-vs-unemployment-divergence",
@@ -189,19 +181,17 @@
       "source_urls": [],
       "summary": "When many leveraged funds hold the same one-way bet, a small adverse move forces them to close at the same time, and that buying or selling pushes the price further against them.",
       "title": "Why crowded trades reverse violently"
+    },
+    {
+      "first_seen": "2026-12-18",
+      "id": "output-tokens-cost-more-than-input",
+      "last_seen": "2026-12-18",
+      "source_urls": [],
+      "summary": "Prefill processes the prompt in parallel and is compute-bound, while decoding generates one token at a time and is memory-bandwidth-bound, so output tokens cost more.",
+      "title": "Why output tokens cost more than input tokens"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-03",
-      "id": "dollar-yen-breaks-160",
-      "last_seen": "2026-12-03",
-      "source_urls": [
-        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
-      ],
-      "summary": "The dollar index rose 0.2% to 105.02, its highest since March 5, 2025, and dollar-yen traded around 160.67-161, past the 160 level that has raised intervention concerns. US yields rose 2-4 bp across the curve and the Nasdaq fell 0.5%.",
-      "title": "Dollar-yen trades above 160 as dollar index reaches 105.02"
-    },
     {
       "first_seen": "2026-12-04",
       "id": "us-november-payrolls-fall-fed-hike",
@@ -392,16 +382,6 @@
   ],
   "scandinavian_tech": [
     {
-      "first_seen": "2026-12-03",
-      "id": "qualia-60m-sek-round",
-      "last_seen": "2026-12-03",
-      "source_urls": [
-        "https://www.breakit.se/artikel/48135/heta-robotbolaget-qualia-fyller-pa-med-60-miljoner-vaxlar-upp-stort-i-stockholm"
-      ],
-      "summary": "Qualia raised SEK 60 million, backed by a fund associated with a major US AI company. It grew from 4 to 20 employees in a year and plans a broader launch and faster Swedish hiring.",
-      "title": "Stockholm robotics company Qualia raises SEK 60M"
-    },
-    {
       "first_seen": "2026-12-07",
       "id": "mavenoid-acquired-by-capacity",
       "last_seen": "2026-12-07",
@@ -440,6 +420,14 @@
       ],
       "summary": "Stockholm developer-infrastructure startup Encore raised SEK 66M (about $6.38M) in a Seed+ round led by DIG Ventures, announced December 9. It builds tools to help teams deploy and manage AI-agent-generated code more safely.",
       "title": "Stockholm's Encore raises SEK 66M Seed+ led by DIG Ventures"
+    },
+    {
+      "first_seen": "2026-12-18",
+      "id": "kime-seed-round",
+      "last_seen": "2026-12-18",
+      "source_urls": [],
+      "summary": "Copenhagen- and Stockholm-based KIME raised $6.2M (\u20ac5.8M / DKK 43M) in a round led by Seed Capital, with PSV Tech, Nordic Makers and King co-founder Riccardo Zacconi. It builds tools to help brands get recommended by AI platforms.",
+      "title": "KIME raises $6.2M seed for marketing tools aimed at AI assistants"
     }
   ],
   "swedish_tech": []
