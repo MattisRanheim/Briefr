@@ -1,16 +1,6 @@
 {
   "ai_llms": [
     {
-      "first_seen": "2026-12-04",
-      "id": "openai-misses-q4-revenue-targets",
-      "last_seen": "2026-12-04",
-      "source_urls": [
-        "https://www.charlotteobserver.com/news/business/article318391876.html"
-      ],
-      "summary": "The WSJ, via Reuters, reported OpenAI is behind its internal fourth-quarter revenue targets, pushing Nasdaq-100 futures down more than 2%. A separate summary said annualized revenue has stalled near $50B.",
-      "title": "OpenAI reportedly behind internal Q4 revenue targets"
-    },
-    {
       "first_seen": "2026-12-05",
       "id": "mi6-chief-ai-crisis-hotlines",
       "last_seen": "2026-12-05",
@@ -53,16 +43,6 @@
   ],
   "data_science_ml": [
     {
-      "first_seen": "2026-12-04",
-      "id": "versamammo-mammography-foundation-model",
-      "last_seen": "2026-12-04",
-      "source_urls": [
-        "https://www.nature.com/articles/s41551-026-01799-0"
-      ],
-      "summary": "A team led by F. Huang, J. Zhu and Y. Yu introduced VersaMammo, evaluated across 92 experiments on five clinical task types. It ranked first in 50 of 68 internal and 20 of 24 external validation experiments.",
-      "title": "VersaMammo mammography foundation model ranks first in 70 of 92 experiments"
-    },
-    {
       "first_seen": "2026-12-07",
       "id": "freehand-single-bash-agent-harness",
       "last_seen": "2026-12-07",
@@ -91,17 +71,19 @@
       ],
       "summary": "Grafana Labs released O11y-1 Flash, an open-weight observability model, and Gavel-1, decision models for judging agent task completion. On o11y-bench, O11y-1 Flash solved 52 of 64 tasks across all three attempts versus 41 of 64 for the top Qwen3.8-27B result.",
       "title": "Grafana releases open-weight O11y-1 Flash and Gavel-1 models"
+    },
+    {
+      "first_seen": "2026-12-19",
+      "id": "ai2-olmo-moe-72b-tpu",
+      "last_seen": "2026-12-19",
+      "source_urls": [
+        "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus"
+      ],
+      "summary": "Ai2 and Google Cloud co-designed a 72.6B-parameter mixture-of-experts Olmo model with 4.1B active parameters. Before mid-training it scored 69.1 on OlmoBaseEval versus 61.4 for dense Olmo 3 32B, using roughly 70% less pretraining compute.",
+      "title": "Ai2 and Google Cloud co-design a 72.6B-parameter MoE Olmo with 4.1B active parameters"
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-12-04",
-      "id": "payrolls-vs-unemployment-divergence",
-      "last_seen": "2026-12-04",
-      "source_urls": [],
-      "summary": "Payrolls come from a survey of employers and the unemployment rate from a survey of households, so the rate can fall when the labour force shrinks.",
-      "title": "Why payrolls can fall while unemployment falls"
-    },
     {
       "first_seen": "2026-12-05",
       "id": "liquidation-cascades-leveraged-futures",
@@ -189,29 +171,17 @@
       "source_urls": [],
       "summary": "Prefill processes the prompt in parallel and is compute-bound, while decoding generates one token at a time and is memory-bandwidth-bound, so output tokens cost more.",
       "title": "Why output tokens cost more than input tokens"
+    },
+    {
+      "first_seen": "2026-12-19",
+      "id": "mid-training-llm-stage",
+      "last_seen": "2026-12-19",
+      "source_urls": [],
+      "summary": "Mid-training is a late stage of pretraining on a shifted, higher-quality data mix with a decaying learning rate, which is why scores taken before it isolate the architecture and recipe.",
+      "title": "What mid-training is and why base evals are measured before it"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-04",
-      "id": "us-november-payrolls-fall-fed-hike",
-      "last_seen": "2026-12-04",
-      "source_urls": [
-        "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/"
-      ],
-      "summary": "Payrolls unexpectedly fell in November while unemployment dropped to 4%. A 25 bp December hike is still priced, but expectations for 2027 hikes fell and the 10-year yield dropped 4 bp to 5.04%.",
-      "title": "US economy loses jobs in November while unemployment falls to 4%"
-    },
-    {
-      "first_seen": "2026-12-04",
-      "id": "bitcoin-falls-to-two-year-low",
-      "last_seen": "2026-12-04",
-      "source_urls": [
-        "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-04/"
-      ],
-      "summary": "Bitcoin fell 3.5% to $51,835 after an overnight drop of roughly 9%, extending a two-year low as the dollar strengthened.",
-      "title": "Bitcoin falls to about $52K, a two-year low"
-    },
     {
       "first_seen": "2026-12-05",
       "id": "bitcoin-falls-below-42k-liquidations",
@@ -428,6 +398,16 @@
       "source_urls": [],
       "summary": "Copenhagen- and Stockholm-based KIME raised $6.2M (\u20ac5.8M / DKK 43M) in a round led by Seed Capital, with PSV Tech, Nordic Makers and King co-founder Riccardo Zacconi. It builds tools to help brands get recommended by AI platforms.",
       "title": "KIME raises $6.2M seed for marketing tools aimed at AI assistants"
+    },
+    {
+      "first_seen": "2026-12-19",
+      "id": "danish-industry-foundation-defense-innovation",
+      "last_seen": "2026-12-19",
+      "source_urls": [
+        "https://techsavvy.media/en/80-million-kroner-for-defense-innovation-fund-aims-to-bring-entrepreneurs-closer-to-the-danish-armed-forces/"
+      ],
+      "summary": "On Dec 17 the Danish Industry Foundation announced 11 projects with grants totaling just under DKK 80 million. They aim to connect entrepreneurs, researchers and investors with the Danish Armed Forces' needs.",
+      "title": "Danish Industry Foundation commits nearly DKK 80M to 11 defense-innovation projects"
     }
   ],
   "swedish_tech": []
