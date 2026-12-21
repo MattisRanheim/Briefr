@@ -161,6 +161,14 @@
       "source_urls": [],
       "summary": "Mid-training is a late stage of pretraining on a shifted, higher-quality data mix with a decaying learning rate, which is why scores taken before it isolate the architecture and recipe.",
       "title": "What mid-training is and why base evals are measured before it"
+    },
+    {
+      "first_seen": "2026-12-21",
+      "id": "fed-funds-futures-hike-probabilities",
+      "last_seen": "2026-12-21",
+      "source_urls": [],
+      "summary": "Fed funds futures settle at 100 minus the average policy rate, so the gap between the implied and current rate, divided by the 25 bp step, gives the market-implied hike probability.",
+      "title": "How a 'probability of a hike' is read off fed funds futures"
     }
   ],
   "quant_finance": [
@@ -312,6 +320,16 @@
       ],
       "summary": "On Dec 17 Germany's 10-year yield rose 3.5 bp to 3.13% and the 2-year rose 3 bp to 3.00% as traders priced an ECB hike that day and another by March 2027.",
       "title": "Bund yields rise as markets price an ECB hike today and another by March"
+    },
+    {
+      "first_seen": "2026-12-21",
+      "id": "fed-january-hike-priced-83-percent",
+      "last_seen": "2026-12-21",
+      "source_urls": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21"
+      ],
+      "summary": "On Dec 21 markets priced an 83% chance of a Fed hike at the January 27 meeting and another 25 bp by June, with the 10-year Treasury yield near 4.99% and Brent at $90.77.",
+      "title": "Markets price 83% odds of a Fed hike on January 27, with another by June"
     }
   ],
   "scandinavian_tech": [
