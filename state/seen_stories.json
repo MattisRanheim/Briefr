@@ -29,19 +29,19 @@
       ],
       "summary": "Mistral released preview versions of the open-weight Mistral 5 Nano and Flash on Dec 17, co-pretrained with NVIDIA and downloadable on Hugging Face. Flash API pricing is $0.21/$0.60 per million input/output tokens, with Nano at half that.",
       "title": "Mistral releases open-weight Mistral 5 Nano and Flash previews"
+    },
+    {
+      "first_seen": "2026-12-22",
+      "id": "anthropic-claude-opus-sonnet-5-6",
+      "last_seen": "2026-12-22",
+      "source_urls": [
+        "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-opus-56-and-claude-sonnet-56/article71844224.ece"
+      ],
+      "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 with gains in coding, reasoning, visual understanding and design. It delayed Opus 5.6's general release to strengthen safeguards.",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6"
     }
   ],
   "data_science_ml": [
-    {
-      "first_seen": "2026-12-07",
-      "id": "freehand-single-bash-agent-harness",
-      "last_seen": "2026-12-07",
-      "source_urls": [
-        "https://blockvision.news/2026/12/06/freehands-single-shell-design-helped-frontier-ai-models-but-hurt-lower-tier-models-in-tests/"
-      ],
-      "summary": "Microsoft Research Asia-led Freehand gives a model one Bash tool and lets it decide how to work. Across 11 frontier-model comparisons it raised benchmark scores by 5.1% on average and cut cost per task by 49.2% versus official harnesses, but it hurt lower-tier models.",
-      "title": "Freehand: single-Bash-tool agent harness lifts scores 5.1% and cuts cost 49.2%"
-    },
     {
       "first_seen": "2026-12-09",
       "id": "moss-fastlane-1-voice-model",
@@ -74,14 +74,6 @@
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-12-07",
-      "id": "crowding-out-bond-supply",
-      "last_seen": "2026-12-07",
-      "source_urls": [],
-      "summary": "Governments and corporations draw on one limited pool of investor money, so a surge of new debt from one borrower raises the yield every other borrower must pay.",
-      "title": "Crowding out: how bond supply competes for the same capital"
-    },
     {
       "first_seen": "2026-12-08",
       "id": "physical-commodity-trader-spreads",
@@ -169,29 +161,17 @@
       "source_urls": [],
       "summary": "Fed funds futures settle at 100 minus the average policy rate, so the gap between the implied and current rate, divided by the 25 bp step, gives the market-implied hike probability.",
       "title": "How a 'probability of a hike' is read off fed funds futures"
+    },
+    {
+      "first_seen": "2026-12-22",
+      "id": "equity-duration-discount-rates",
+      "last_seen": "2026-12-22",
+      "source_urls": [],
+      "summary": "A stock's value is a discounted stream of cash flows, so firms whose cash arrives far in the future lose more value when long yields rise.",
+      "title": "Equity duration: why long-dated growth stocks are rate-sensitive"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-07",
-      "id": "chip-stocks-tesla-slide-dec-7",
-      "last_seen": "2026-12-07",
-      "source_urls": [
-        "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
-      ],
-      "summary": "At 9:57 a.m. ET on Dec 7 the S&P 500 was down 0.60% and the Nasdaq Composite down 1.17%, while the Philadelphia Semiconductor Index fell 5%. Tesla dropped 11.2% after Tesla and SpaceX ended merger talks, and US exchanges began their first 23-hour session.",
-      "title": "Semiconductor index drops 5% and Tesla falls 11% as AI worries spread"
-    },
-    {
-      "first_seen": "2026-12-07",
-      "id": "bis-ai-selloff-healthy-debt-warning",
-      "last_seen": "2026-12-07",
-      "source_urls": [
-        "https://www.reuters.com/business/retail-consumer/global-markets-bis-pix-2026-12-07/"
-      ],
-      "summary": "The Bank for International Settlements called the multi-trillion-dollar AI-market selloff a 'healthy development'. It warned that rising borrowing by hyperscalers and chipmakers could eventually compete with governments for investor capital.",
-      "title": "BIS calls AI-market selloff healthy but warns on hyperscaler borrowing"
-    },
     {
       "first_seen": "2026-12-08",
       "id": "nvidia-slide-fed-hike-odds",
@@ -330,19 +310,30 @@
       ],
       "summary": "On Dec 21 markets priced an 83% chance of a Fed hike at the January 27 meeting and another 25 bp by June, with the 10-year Treasury yield near 4.99% and Brent at $90.77.",
       "title": "Markets price 83% odds of a Fed hike on January 27, with another by June"
+    },
+    {
+      "first_seen": "2026-12-22",
+      "id": "house-china-tech-bill-chip-jitters",
+      "last_seen": "2026-12-22",
+      "source_urls": [
+        "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+      ],
+      "summary": "The US House passed broad legislation limiting China's access to sensitive US technology. On Tuesday S&P 500 futures fell 0.28% and Nasdaq 100 futures 1%, and Asian shares weakened on renewed AI-trade concern.",
+      "title": "House passes China tech-access bill; Nasdaq 100 futures drop 1%"
+    },
+    {
+      "first_seen": "2026-12-22",
+      "id": "ten-year-yield-5-02-stocks-rise",
+      "last_seen": "2026-12-22",
+      "source_urls": [
+        "https://live.euronext.com/en/financial-news/shares-climb-asia-traders-wary-nvidia-inflation"
+      ],
+      "summary": "On Monday the S&P 500 rose 0.66%, the Nasdaq 0.52% and the Dow 0.45% while the 10-year Treasury yield stood at 5.02%. Markets priced an 85% chance of a Fed hike on January 27.",
+      "title": "10-year yield at 5.02% as US stocks rise; January hike priced at 85%"
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-12-07",
-      "id": "mavenoid-acquired-by-capacity",
-      "last_seen": "2026-12-07",
-      "source_urls": [
-        "https://www.breakit.se/artikel/48225/svenska-ai-bolaget-mavenoid-saljs-for-300-miljoner"
-      ],
-      "summary": "US serial acquirer Capacity is buying Swedish AI customer-support company Mavenoid for a reported SEK 300 million. Mavenoid's technology joins Capacity's AI-support platform.",
-      "title": "Capacity acquires Swedish AI support company Mavenoid for SEK 300M"
-    },
     {
       "first_seen": "2026-12-09",
       "id": "sierra-stockholm-office",
