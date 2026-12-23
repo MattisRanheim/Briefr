@@ -71,17 +71,19 @@
       ],
       "summary": "Ai2 and Google Cloud co-designed a 72.6B-parameter mixture-of-experts Olmo model with 4.1B active parameters. Before mid-training it scored 69.1 on OlmoBaseEval versus 61.4 for dense Olmo 3 32B, using roughly 70% less pretraining compute.",
       "title": "Ai2 and Google Cloud co-design a 72.6B-parameter MoE Olmo with 4.1B active parameters"
+    },
+    {
+      "first_seen": "2026-12-23",
+      "id": "boltz-1-nature-methods-release",
+      "last_seen": "2026-12-23",
+      "source_urls": [
+        "https://www.nature.com/articles/s41592-026-03389-z"
+      ],
+      "summary": "A Nature Methods paper on Dec 21 introduces Boltz-1, an open-source model reported to approach and often match AlphaFold 3's accuracy on 3D biomolecular complexes. Its training code and data-processing pipelines are public, unlike the restricted alternatives.",
+      "title": "Boltz-1, an open-source AlphaFold 3 alternative, published in Nature Methods"
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-12-08",
-      "id": "physical-commodity-trader-spreads",
-      "last_seen": "2026-12-08",
-      "source_urls": [],
-      "summary": "Physical traders profit from location and time price spreads, which widen in disruptions and reward whoever controls ships, storage and credit.",
-      "title": "How physical commodity traders earn money from disruption"
-    },
     {
       "first_seen": "2026-12-09",
       "id": "reserve-management-purchases",
@@ -169,30 +171,17 @@
       "source_urls": [],
       "summary": "A stock's value is a discounted stream of cash flows, so firms whose cash arrives far in the future lose more value when long yields rise.",
       "title": "Equity duration: why long-dated growth stocks are rate-sensitive"
+    },
+    {
+      "first_seen": "2026-12-23",
+      "id": "policy-uncertainty-priced-in-probabilities",
+      "last_seen": "2026-12-23",
+      "source_urls": [],
+      "summary": "Prices reflect probability-weighted outcomes, so a headline that shifts the odds of a policy moves prices before any law exists.",
+      "title": "Why markets move on policy that hasn't happened yet"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-08",
-      "id": "nvidia-slide-fed-hike-odds",
-      "last_seen": "2026-12-08",
-      "source_urls": [
-        "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
-        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/"
-      ],
-      "summary": "Asian shares extended the AI-valuation selloff. Nvidia rebounded 1.4% premarket after losing more than 16% in four sessions, while a 25 bp Fed hike on December 9 was priced at 93.6% and the 10-year yield was 4.987%.",
-      "title": "Nvidia down over 16% in four sessions as Fed hike odds slip to 93.6%"
-    },
-    {
-      "first_seen": "2026-12-08",
-      "id": "trafigura-record-profit-dividend",
-      "last_seen": "2026-12-08",
-      "source_urls": [
-        "https://www.reuters.com/markets/europe/trafigura-posts-record-83-billion-profit-nearly-triples-dividend-2026-12-08/"
-      ],
-      "summary": "Commodities trader Trafigura reported a record annual profit of $8.3 billion and nearly tripled its dividend, attributing the result to energy-supply disruptions linked to the U.S.\u2013Iran war.",
-      "title": "Trafigura posts record $8.3B profit and nearly triples dividend"
-    },
     {
       "first_seen": "2026-12-09",
       "id": "fed-hikes-25bp-signals-2027",
@@ -331,6 +320,16 @@
       ],
       "summary": "On Monday the S&P 500 rose 0.66%, the Nasdaq 0.52% and the Dow 0.45% while the 10-year Treasury yield stood at 5.02%. Markets priced an 85% chance of a Fed hike on January 27.",
       "title": "10-year yield at 5.02% as US stocks rise; January hike priced at 85%"
+    },
+    {
+      "first_seen": "2026-12-23",
+      "id": "us-chip-export-bill-asia-selloff",
+      "last_seen": "2026-12-23",
+      "source_urls": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/"
+      ],
+      "summary": "On Dec 23 Taiwan's tech-heavy index fell 3.6%, the Nikkei more than 1% and Nasdaq futures 0.4% on the prospect of new US AI-chip export limits to China. Trump stopped short of endorsing the congressional bill.",
+      "title": "Taiwan tech index falls 3.6% as Trump stops short of endorsing chip-export bill"
     }
   ],
   "scandinavian_tech": [
