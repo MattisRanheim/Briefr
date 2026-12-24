@@ -43,16 +43,6 @@
   ],
   "data_science_ml": [
     {
-      "first_seen": "2026-12-09",
-      "id": "moss-fastlane-1-voice-model",
-      "last_seen": "2026-12-09",
-      "source_urls": [
-        "https://www.moss.dev/blog/moss-fastlane"
-      ],
-      "summary": "Moss Inference launched fastlane-1 for low-latency voice agents. It scored a 64.5% task-completion pass rate and 242 ms median time to first token, ranking No. 1 of 32 models in Bluejay Labs' CALLM evaluation.",
-      "title": "Moss Inference's fastlane-1 ranks first of 32 models on Bluejay Labs' CALLM voice-agent benchmark"
-    },
-    {
       "first_seen": "2026-12-11",
       "id": "grafana-o11y-1-flash-release",
       "last_seen": "2026-12-11",
@@ -84,14 +74,6 @@
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-12-09",
-      "id": "reserve-management-purchases",
-      "last_seen": "2026-12-09",
-      "source_urls": [],
-      "summary": "Central banks can buy securities to keep bank reserves ample as the system grows, which is a plumbing operation distinct from QE's aim of lowering long-term yields.",
-      "title": "Reserve-management purchases: buying bonds without easing"
-    },
     {
       "first_seen": "2026-12-10",
       "id": "yield-curve-flattening-2s10s",
@@ -179,21 +161,17 @@
       "source_urls": [],
       "summary": "Prices reflect probability-weighted outcomes, so a headline that shifts the odds of a policy moves prices before any law exists.",
       "title": "Why markets move on policy that hasn't happened yet"
+    },
+    {
+      "first_seen": "2026-12-24",
+      "id": "thin-holiday-liquidity-price-moves",
+      "last_seen": "2026-12-24",
+      "source_urls": [],
+      "summary": "With fewer participants, order books are shallower, so a given order moves the price further and holiday moves carry less information.",
+      "title": "Why thin holiday trading exaggerates price moves"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-09",
-      "id": "fed-hikes-25bp-signals-2027",
-      "last_seen": "2026-12-09",
-      "source_urls": [
-        "https://reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-        "https://reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
-        "https://reuters.com/business/finance/fed-gets-closer-critical-debate-over-future-balance-sheet-2026-12-09/"
-      ],
-      "summary": "The Fed raised rates by 25 bp and indicated 50 bp more could follow by end-2027. The S&P 500 fell 0.78% to 7,200.75 and the Nasdaq 0.71% to 23,855.39. Officials are also weighing reserve-management purchases on a roughly $6.8T balance sheet.",
-      "title": "Fed hikes 25 bp and signals another 50 bp by end of 2027"
-    },
     {
       "first_seen": "2026-12-10",
       "id": "wall-street-ai-financing-selloff",
@@ -330,19 +308,19 @@
       ],
       "summary": "On Dec 23 Taiwan's tech-heavy index fell 3.6%, the Nikkei more than 1% and Nasdaq futures 0.4% on the prospect of new US AI-chip export limits to China. Trump stopped short of endorsing the congressional bill.",
       "title": "Taiwan tech index falls 3.6% as Trump stops short of endorsing chip-export bill"
+    },
+    {
+      "first_seen": "2026-12-24",
+      "id": "us-china-trade-truce-extension-core-inflation",
+      "last_seen": "2026-12-24",
+      "source_urls": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
+      ],
+      "summary": "The S&P 500 gained 0.8% and the Nasdaq 1.1% in the prior session, led by Nvidia (+4.4%), after the US\u2013China trade truce was extended. US core inflation reached 3.4% year over year in November, reinforcing rate-hike expectations.",
+      "title": "Stocks rise on US\u2013China trade-truce extension as November core inflation hits 3.4%"
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-12-09",
-      "id": "sierra-stockholm-office",
-      "last_seen": "2026-12-09",
-      "source_urls": [
-        "https://www.breakit.se/artikel/48244/openai-ordforandens-bret-taylors-bolag-sierra-oppnar-kontor-i-stockholm"
-      ],
-      "summary": "Bret Taylor's AI company Sierra will open a Stockholm office in early 2027 and has started recruiting in Sweden. It raised $1.75B at a $30B valuation in late November.",
-      "title": "Sierra to open a Stockholm office in early 2027"
-    },
     {
       "first_seen": "2026-12-10",
       "id": "fraxis-raises-1m-scam-payments",
