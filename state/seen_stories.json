@@ -71,17 +71,19 @@
       ],
       "summary": "A Nature Methods paper on Dec 21 introduces Boltz-1, an open-source model reported to approach and often match AlphaFold 3's accuracy on 3D biomolecular complexes. Its training code and data-processing pipelines are public, unlike the restricted alternatives.",
       "title": "Boltz-1, an open-source AlphaFold 3 alternative, published in Nature Methods"
+    },
+    {
+      "first_seen": "2026-12-25",
+      "id": "quickgamebench-real-time-agents",
+      "last_seen": "2026-12-25",
+      "source_urls": [
+        "https://arxiv.org/abs/2612.40075"
+      ],
+      "summary": "QuickGameBench evaluated 18 AI systems on real-time games against a five-person human panel. The best system, OpenAI's Skydive (GPT-6.1 Terra), scored 0.605 and cleared 31 of 60 trials, versus 0.793 for humans, and the same model scored 0.018 in a turn-based Codex harness.",
+      "title": "QuickGameBench: best AI agent scores 0.605 vs 0.793 for humans on real-time games"
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-12-10",
-      "id": "yield-curve-flattening-2s10s",
-      "last_seen": "2026-12-10",
-      "source_urls": [],
-      "summary": "The 2-year yield tracks the expected policy path while the 10-year reflects longer-run growth and inflation, so hikes tend to lift the short end more and narrow the 2s10s spread.",
-      "title": "Why rate hikes flatten the yield curve"
-    },
     {
       "first_seen": "2026-12-11",
       "id": "credit-spread-merton-model",
@@ -169,29 +171,17 @@
       "source_urls": [],
       "summary": "With fewer participants, order books are shallower, so a given order moves the price further and holiday moves carry less information.",
       "title": "Why thin holiday trading exaggerates price moves"
+    },
+    {
+      "first_seen": "2026-12-25",
+      "id": "real-time-vs-turn-based-agents",
+      "last_seen": "2026-12-25",
+      "source_urls": [],
+      "summary": "In a turn-based loop the environment pauses during inference, but in real time latency becomes part of the policy, since actions are applied to a world that has already moved on.",
+      "title": "Why real-time evaluation is a different problem from turn-based"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-10",
-      "id": "wall-street-ai-financing-selloff",
-      "last_seen": "2026-12-10",
-      "source_urls": [
-        "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
-      ],
-      "summary": "US equity indexes fell almost 3% on Thursday as investors sold AI-related technology and industrial stocks over the financing and profitability of AI investment. Initial jobless claims were 193,000 versus a 191,000 consensus.",
-      "title": "US stocks fall almost 3% as AI-financing worries intensify"
-    },
-    {
-      "first_seen": "2026-12-10",
-      "id": "treasury-curve-flattens-2s10s",
-      "last_seen": "2026-12-10",
-      "source_urls": [
-        "https://www.reuters.com/commentary/reuters-open-interest/feds-hawkish-surprise-isnt-hawkish-enough-2026-12-10/"
-      ],
-      "summary": "The Fed's hike to 4.00%-4.25% was unanimous, with a further 50 bp signaled for 2027. The 2s10s spread narrowed to about 13 bp, its flattest since December 2024.",
-      "title": "Treasury 2s10s curve flattens to about 13 bp after unanimous Fed hike"
-    },
     {
       "first_seen": "2026-12-11",
       "id": "us-junk-bond-spreads-ai-debt",
@@ -321,16 +311,6 @@
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-12-10",
-      "id": "fraxis-raises-1m-scam-payments",
-      "last_seen": "2026-12-10",
-      "source_urls": [
-        "https://forbesdenmark.com/dtu-spinout-fraxis-raises-e1-million-to-help-banks-stop-payments-to-scammers/"
-      ],
-      "summary": "Danish DTU spinout FRAXIS raised \u20ac1 million from PSV Tech, DTU SkyFactory and EIFO. Its technology helps banks detect and stop payments to scammers, and its system checks links users add to wish lists in Denmark, Norway and Sweden.",
-      "title": "DTU spinout FRAXIS raises \u20ac1M to help banks stop scam payments"
-    },
     {
       "first_seen": "2026-12-11",
       "id": "encore-seed-plus-dig-ventures",
