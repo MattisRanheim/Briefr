@@ -1,16 +1,6 @@
 {
   "ai_llms": [
     {
-      "first_seen": "2026-12-11",
-      "id": "openai-gpt-6-3-astra-launch",
-      "last_seen": "2026-12-11",
-      "source_urls": [
-        "https://reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11"
-      ],
-      "summary": "OpenAI released GPT-6.3 Astra, which can work autonomously on one problem for over 24 hours and which OpenAI says beats Gemini 4 Neon and Claude Fable 5.2 on complex coding at about a tenth of Fable's per-task cost. API pricing is unchanged at $8/$40 per million tokens.",
-      "title": "OpenAI launches GPT-6.3 Astra with 24-hour persistent mode"
-    },
-    {
       "first_seen": "2026-12-15",
       "id": "deepseek-v4-1-flash-1214-release",
       "last_seen": "2026-12-15",
@@ -43,16 +33,6 @@
   ],
   "data_science_ml": [
     {
-      "first_seen": "2026-12-11",
-      "id": "grafana-o11y-1-flash-release",
-      "last_seen": "2026-12-11",
-      "source_urls": [
-        "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
-      ],
-      "summary": "Grafana Labs released O11y-1 Flash, an open-weight observability model, and Gavel-1, decision models for judging agent task completion. On o11y-bench, O11y-1 Flash solved 52 of 64 tasks across all three attempts versus 41 of 64 for the top Qwen3.8-27B result.",
-      "title": "Grafana releases open-weight O11y-1 Flash and Gavel-1 models"
-    },
-    {
       "first_seen": "2026-12-19",
       "id": "ai2-olmo-moe-72b-tpu",
       "last_seen": "2026-12-19",
@@ -84,14 +64,6 @@
     }
   ],
   "explainers": [
-    {
-      "first_seen": "2026-12-11",
-      "id": "credit-spread-merton-model",
-      "last_seen": "2026-12-11",
-      "source_urls": [],
-      "summary": "In Merton's model a company's equity is a call option on its assets, so the credit spread is the price of the default put embedded in its debt and widens with leverage and asset volatility.",
-      "title": "What a credit spread actually prices (the Merton view)"
-    },
     {
       "first_seen": "2026-12-15",
       "id": "two-year-yield-expected-path-term-premium",
@@ -179,29 +151,17 @@
       "source_urls": [],
       "summary": "In a turn-based loop the environment pauses during inference, but in real time latency becomes part of the policy, since actions are applied to a world that has already moved on.",
       "title": "Why real-time evaluation is a different problem from turn-based"
+    },
+    {
+      "first_seen": "2026-12-26",
+      "id": "rare-earth-processing-chokepoint",
+      "last_seen": "2026-12-26",
+      "source_urls": [],
+      "summary": "China's leverage comes from dominating the separation and refining of rare earths and magnet production, not from owning the ore, so export licensing can squeeze supply without an outright ban.",
+      "title": "Why rare earths give China leverage: the chokepoint is processing"
     }
   ],
   "quant_finance": [
-    {
-      "first_seen": "2026-12-11",
-      "id": "us-junk-bond-spreads-ai-debt",
-      "last_seen": "2026-12-11",
-      "source_urls": [
-        "http://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
-      ],
-      "summary": "The average spread on US-dollar junk bonds reached 377 bp over Treasuries in late November, up 117 bp in three months and the highest since April 2025, as heavy AI-infrastructure borrowing raises supply and financing costs for weaker companies.",
-      "title": "US junk bond spreads hit 377 bp on AI borrowing worries"
-    },
-    {
-      "first_seen": "2026-12-11",
-      "id": "asia-selloff-kospi-taiwan-warsh",
-      "last_seen": "2026-12-11",
-      "source_urls": [
-        "http://reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
-      ],
-      "summary": "South Korea's KOSPI and Taiwan equities fell nearly 5% and Japan's Nikkei more than 3% after Fed Chair Kevin Warsh said inflation remained 'too high' following the hike. US futures were down about 0.4-0.5% and the dollar strengthened.",
-      "title": "KOSPI and Taiwan stocks fall nearly 5% after Warsh says inflation too high"
-    },
     {
       "first_seen": "2026-12-15",
       "id": "oracle-earnings-ai-selloff-deepens",
@@ -308,19 +268,19 @@
       ],
       "summary": "The S&P 500 gained 0.8% and the Nasdaq 1.1% in the prior session, led by Nvidia (+4.4%), after the US\u2013China trade truce was extended. US core inflation reached 3.4% year over year in November, reinforcing rate-hike expectations.",
       "title": "Stocks rise on US\u2013China trade-truce extension as November core inflation hits 3.4%"
+    },
+    {
+      "first_seen": "2026-12-26",
+      "id": "trump-sign-china-chip-bill",
+      "last_seen": "2026-12-26",
+      "source_urls": [
+        "https://www.dawn.com/news/2053856/wall-street-higher-dollar-dips"
+      ],
+      "summary": "On Dec 24 Trump said he would sign legislation restricting China's access to advanced AI chips, and Reuters reported China was weighing broader rare-earth restrictions in response. US stocks still rose in a shortened session: Dow +0.86%, S&P 500 +0.71%, Nasdaq +0.63%.",
+      "title": "Trump says he will sign China AI-chip curbs; Beijing weighs wider rare-earth restrictions"
     }
   ],
   "scandinavian_tech": [
-    {
-      "first_seen": "2026-12-11",
-      "id": "encore-seed-plus-dig-ventures",
-      "last_seen": "2026-12-11",
-      "source_urls": [
-        "https://dealroom.co/news/180355-encore-raises-6-38m-to-help-ai-agents-ship-code-safely/"
-      ],
-      "summary": "Stockholm developer-infrastructure startup Encore raised SEK 66M (about $6.38M) in a Seed+ round led by DIG Ventures, announced December 9. It builds tools to help teams deploy and manage AI-agent-generated code more safely.",
-      "title": "Stockholm's Encore raises SEK 66M Seed+ led by DIG Ventures"
-    },
     {
       "first_seen": "2026-12-18",
       "id": "kime-seed-round",
